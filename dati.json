@@ -1,7 +1,7 @@
 {
   "temperature": 14.4,
-  "humidity": 53.0,
-  "vpd": 0.681,
+  "humidity": 52.8,
+  "vpd": 0.684,
   "ph": 5.87,
   "ec_us_cm": 1174.0,
   "tds_ppm": 634.0,
@@ -10,5 +10,5 @@
   "volume_L": 29.13,
   "fill_percent": 59.8,
   "h_plant_cm": 1.4,
-  "timestamp": "2026/11/30 09:49:09"
+  "timestamp": "2026/11/30 09:54:21"
 }
