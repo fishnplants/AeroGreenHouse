@@ -2,9 +2,9 @@
   "temperature": 13.1,
   "humidity": 52.5,
   "vpd": 0.639,
-  "ph": 5.81,
-  "ec_us_cm": 1421.0,
-  "tds_ppm": 768.0,
+  "ph": 5.83,
+  "ec_us_cm": 1424.0,
+  "tds_ppm": 769.0,
   "salinity_psu": 0.71,
   "water_level_cm": 21.0,
   "volume_L": 30.07,
@@ -62,5 +62,5 @@
       "message": "Non è stato possibile leggere il sensore di conducibilità (EC), controlla il motivo: Nessuna risposta dalla scheda 'Board4' (/dev/ttyUSB0) al comando 'read_EC,100' entro 15s."
     }
   ],
-  "timestamp": "2026/12/04 14:33:01"
+  "timestamp": "2026/12/04 14:38:10"
 }
