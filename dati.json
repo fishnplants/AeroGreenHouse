@@ -1,7 +1,7 @@
 {
   "temperature": 12.3,
-  "humidity": 50.0,
-  "vpd": 0.643,
+  "humidity": 49.6,
+  "vpd": 0.648,
   "ph": 5.83,
   "ec_us_cm": 1349.0,
   "tds_ppm": 729.0,
@@ -62,5 +62,5 @@
       "message": "Non è stato possibile leggere il sensore di pH, controlla il motivo: Nessuna risposta dalla scheda 'Board4' (/dev/ttyUSB0) al comando 'read_pH,A0' entro 15s."
     }
   ],
-  "timestamp": "2026/12/05 03:53:46"
+  "timestamp": "2026/12/05 03:58:54"
 }
