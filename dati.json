@@ -1,7 +1,7 @@
 {
   "temperature": 12.3,
-  "humidity": 50.0,
-  "vpd": 0.643,
+  "humidity": 49.8,
+  "vpd": 0.645,
   "ph": 5.78,
   "ec_us_cm": 1291.0,
   "tds_ppm": 698.0,
@@ -11,11 +11,6 @@
   "fill_percent": 63.8,
   "h_plant_cm": 1.1,
   "errors": [
-    {
-      "timestamp": "2026/12/03 17:44:53",
-      "source": "US_water",
-      "message": "Non è stato possibile leggere il sensore ultrasonico del serbatoio, controlla il motivo: Nessuna risposta dalla scheda 'Board4' (/dev/ttyUSB0) al comando 'read_us,2,3' entro 15s."
-    },
     {
       "timestamp": "2026/12/03 17:53:17",
       "source": "pH",
@@ -60,7 +55,12 @@
       "timestamp": "2026/12/04 23:08:23",
       "source": "pH",
       "message": "Non è stato possibile leggere il sensore di pH, controlla il motivo: Nessuna risposta dalla scheda 'Board4' (/dev/ttyUSB0) al comando 'read_pH,A0' entro 15s."
+    },
+    {
+      "timestamp": "2026/12/05 04:39:59",
+      "source": "pH",
+      "message": "Non è stato possibile leggere il sensore di pH, controlla il motivo: Nessuna risposta dalla scheda 'Board4' (/dev/ttyUSB0) al comando 'read_pH,A0' entro 15s."
     }
   ],
-  "timestamp": "2026/12/05 04:34:56"
+  "timestamp": "2026/12/05 04:40:05"
 }
