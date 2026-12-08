@@ -62,5 +62,5 @@
       "message": "Non è stato possibile leggere il sensore ultrasonico della crescita, controlla il motivo: Nessuna risposta dalla scheda 'Board4' (/dev/ttyUSB0) al comando 'read_us,4,5' entro 15s."
     }
   ],
-  "timestamp": "2026/12/08 17:07:36"
+  "timestamp": "2026/12/08 17:12:49"
 }
