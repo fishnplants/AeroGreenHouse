@@ -1,14 +1,14 @@
 {
   "temperature": 12.3,
-  "humidity": 60.5,
-  "vpd": 0.508,
+  "humidity": 60.2,
+  "vpd": 0.511,
   "ph": 6.18,
-  "ec_us_cm": 1078.0,
-  "tds_ppm": 583.0,
+  "ec_us_cm": 1075.0,
+  "tds_ppm": 581.0,
   "salinity_psu": 0.53,
   "water_level_cm": 19.3,
   "volume_L": 27.61,
   "fill_percent": 56.7,
   "h_plant_cm": 6.0,
-  "timestamp": "2026/12/10 23:22:51"
+  "timestamp": "2026/12/10 23:28:04"
 }
