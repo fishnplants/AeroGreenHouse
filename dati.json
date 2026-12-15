@@ -1,21 +1,16 @@
 {
   "temperature": 12.9,
-  "humidity": 67.5,
-  "vpd": 0.432,
-  "ph": 4.69,
+  "humidity": 67.2,
+  "vpd": 0.436,
+  "ph": 5.28,
   "ec_us_cm": 1807.0,
   "tds_ppm": 976.0,
   "salinity_psu": 0.91,
   "water_level_cm": 12.7,
-  "volume_L": 18.19,
+  "volume_L": 18.2,
   "fill_percent": 37.4,
-  "h_plant_cm": 1.9,
+  "h_plant_cm": 5.2,
   "errors": [
-    {
-      "timestamp": "2026/12/15 15:59:32",
-      "source": "pH",
-      "message": "Non è stato possibile leggere il sensore di pH, controlla il motivo: Nessuna risposta dalla scheda 'Board4' (/dev/ttyUSB0) al comando 'read_pH,A0' entro 15s."
-    },
     {
       "timestamp": "2026/12/15 15:59:47",
       "source": "EC",
@@ -60,7 +55,12 @@
       "timestamp": "2026/12/15 18:00:47",
       "source": "EC",
       "message": "Non è stato possibile leggere il sensore di conducibilità (EC), controlla il motivo: Nessuna risposta dalla scheda 'Board4' (/dev/ttyUSB0) al comando 'read_EC,100' entro 15s."
+    },
+    {
+      "timestamp": "2026/12/15 18:11:44",
+      "source": "EC",
+      "message": "Non è stato possibile leggere il sensore di conducibilità (EC), controlla il motivo: lettura non attendibile, controlla il collegamento della sonda alla scheda 'Board4'."
     }
   ],
-  "timestamp": "2026/12/15 18:11:19"
+  "timestamp": "2026/12/15 18:16:36"
 }
