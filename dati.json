@@ -1,7 +1,7 @@
 {
   "temperature": 12.3,
-  "humidity": 63.5,
-  "vpd": 0.469,
+  "humidity": 63.6,
+  "vpd": 0.468,
   "ph": 5.11,
   "ec_us_cm": 1807.0,
   "tds_ppm": 976.0,
@@ -11,11 +11,6 @@
   "fill_percent": 33.2,
   "h_plant_cm": 5.2,
   "errors": [
-    {
-      "timestamp": "2026/12/16 08:15:26",
-      "source": "EC",
-      "message": "Non è stato possibile leggere il sensore di conducibilità (EC), controlla il motivo: lettura non attendibile, controlla il collegamento della sonda alla scheda 'Board4'."
-    },
     {
       "timestamp": "2026/12/16 08:45:34",
       "source": "EC",
@@ -60,7 +55,12 @@
       "timestamp": "2026/12/16 11:46:51",
       "source": "EC",
       "message": "Non è stato possibile leggere il sensore di conducibilità (EC), controlla il motivo: Nessuna risposta dalla scheda 'Board4' (/dev/ttyUSB0) al comando 'read_EC,100' entro 15s."
+    },
+    {
+      "timestamp": "2026/12/16 12:13:59",
+      "source": "US_water",
+      "message": "Non è stato possibile leggere il sensore ultrasonico del serbatoio, controlla il motivo: Nessuna risposta dalla scheda 'Board4' (/dev/ttyUSB0) al comando 'read_us,2,3' entro 15s."
     }
   ],
-  "timestamp": "2026/12/16 12:10:32"
+  "timestamp": "2026/12/16 12:15:43"
 }
