@@ -1,8 +1,8 @@
 {
   "temperature": 11.9,
-  "humidity": 59.6,
-  "vpd": 0.507,
-  "ph": 5.07,
+  "humidity": 59.1,
+  "vpd": 0.514,
+  "ph": 5.13,
   "ec_us_cm": 1807.0,
   "tds_ppm": 976.0,
   "salinity_psu": 0.91,
@@ -11,11 +11,6 @@
   "fill_percent": 35.6,
   "h_plant_cm": 5.2,
   "errors": [
-    {
-      "timestamp": "2026/12/15 20:42:18",
-      "source": "EC",
-      "message": "Non è stato possibile leggere il sensore di conducibilità (EC), controlla il motivo: lettura non attendibile, controlla il collegamento della sonda alla scheda 'Board4'."
-    },
     {
       "timestamp": "2026/12/15 21:12:26",
       "source": "EC",
@@ -60,7 +55,12 @@
       "timestamp": "2026/12/16 01:13:32",
       "source": "EC",
       "message": "Non è stato possibile leggere il sensore di conducibilità (EC), controlla il motivo: lettura non attendibile, controlla il collegamento della sonda alla scheda 'Board4'."
+    },
+    {
+      "timestamp": "2026/12/16 01:43:40",
+      "source": "EC",
+      "message": "Non è stato possibile leggere il sensore di conducibilità (EC), controlla il motivo: lettura non attendibile, controlla il collegamento della sonda alla scheda 'Board4'."
     }
   ],
-  "timestamp": "2026/12/16 01:40:18"
+  "timestamp": "2026/12/16 01:45:32"
 }
