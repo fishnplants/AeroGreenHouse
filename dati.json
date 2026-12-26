@@ -3,12 +3,12 @@
   "humidity": 69.4,
   "vpd": 0.426,
   "ph": 6.95,
-  "ec_us_cm": 381.6,
-  "tds_ppm": 206.0,
+  "ec_us_cm": 376.6,
+  "tds_ppm": 203.0,
   "salinity_psu": 0.18,
   "water_level_cm": 8.6,
   "volume_L": 12.3,
   "fill_percent": 25.3,
   "h_plant_cm": 9.2,
-  "timestamp": "2026/12/26 16:12:11"
+  "timestamp": "2026/12/26 16:22:21"
 }
