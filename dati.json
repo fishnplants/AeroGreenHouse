@@ -1,7 +1,7 @@
 {
   "temperature": 12.1,
-  "humidity": 68.9,
-  "vpd": 0.395,
+  "humidity": 68.8,
+  "vpd": 0.396,
   "ph": 5.7,
   "ec_us_cm": 1251.0,
   "tds_ppm": 676.0,
@@ -22,5 +22,5 @@
       "message": "Non è stato possibile leggere il sensore di conducibilità (EC), controlla il motivo: lettura non attendibile, controlla il collegamento della sonda alla scheda 'Board4'."
     }
   ],
-  "timestamp": "2026/12/31 04:42:10"
+  "timestamp": "2026/12/31 04:52:21"
 }
